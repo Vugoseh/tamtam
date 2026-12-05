@@ -1,0 +1,16 @@
+{
+  "name": "TAMTAM",
+  "short_name": "TAMTAM",
+  "description": "A calm routine companion: time with God, ministry, goals, money and art.",
+  "start_url": "./#today",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdf1f5",
+  "theme_color": "#fdf1f5",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
