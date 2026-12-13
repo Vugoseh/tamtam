@@ -1,5 +1,5 @@
 /* TAMTAM offline support. Bump VERSION on every release so phones pick up the new files. */
-const VERSION = 'tamtam-2026-12-05-1';
+const VERSION = 'tamtam-2026-12-13-1';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {

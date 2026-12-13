@@ -5,7 +5,7 @@
 /* ---------- helpers ---------- */
 const KEY = 'tamtam-v1';
 const $ = (s) => document.querySelector(s);
-const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 const pad = (n) => String(n).padStart(2, '0');
 const dkey = (d = new Date()) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
@@ -138,7 +138,7 @@ sheetBg.addEventListener('click', closeSheet);
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !sheet.hidden) closeSheet(); });
 
 function field(x, i) {
-  const n = 'f' + i, v = x.value ?? '';
+  const n = 'f' + i, v = x.value == null ? '' : x.value;
   if (x.type === 'textarea') return `<label class="field"><span>${esc(x.label)}</span><textarea name="${n}" placeholder="${esc(x.placeholder || '')}">${esc(v)}</textarea></label>`;
   if (x.type === 'select') return `<label class="field"><span>${esc(x.label)}</span><select name="${n}">${x.options.map(([ov, ol]) => `<option value="${esc(ov)}"${String(ov) === String(v) ? ' selected' : ''}>${esc(ol)}</option>`).join('')}</select></label>`;
   if (x.type === 'checkbox') return `<label class="field inline"><input type="checkbox" name="${n}"${v ? ' checked' : ''} style="width:24px;height:24px"><span>${esc(x.label)}</span></label>`;
