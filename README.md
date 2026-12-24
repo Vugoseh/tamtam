@@ -14,8 +14,11 @@ It was redesigned from scratch in December 2026 from her own questionnaire answe
 
 ## How it works
 
-- A plain HTML/CSS/JS web app with no build step and no server. It installs on an iPhone from Safari (Share › Add to Home Screen).
-- It works offline (`sw.js`). Bump `VERSION` in `sw.js` on every release so phones pick up the new files.
+- A plain HTML/CSS/JS web app with no server. It installs on a phone from the browser (iPhone: Safari › Share › Add to Home Screen).
+- It needs nothing outside GitHub Pages to open: the fonts are stored in `fonts/` (Fraunces and Nunito, SIL Open Font License), not loaded from Google Fonts.
+- `app.js` is **built** from `src/app.js` and `src/polyfills.js` into plain ES5, so it also runs on older Android and iPhone browsers. Edit the files in `src/`, then run `npm install` (once) and `npm run build`.
+- If anything stops it from starting, the page shows a message with the browser's details instead of a blank screen.
+- It works offline (`sw.js`). It loads fresh files from the internet first and uses the saved copy only when offline or very slow, so a phone can't get stuck on an old version. On every release, bump `VERSION` in `sw.js` and the `?v=` number on `app.js` and `styles.css` in `index.html` (and in `sw.js`).
 - All data stays on the phone: `localStorage` for everything, plus IndexedDB for art photos. There's no account, no tracking and no ads.
 - Settings › Backup saves a JSON file (photos included) that she can keep in Files or iCloud Drive, and restore later.
 

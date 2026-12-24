@@ -1,4 +1,7 @@
 /* TAMTAM: blush pink, lilac and berry, plum at night. Fraunces titles, Nunito text. */
+/* Fonts are stored with the app (no Google Fonts), so nothing outside GitHub is needed to open it. Fraunces and Nunito: SIL Open Font License. */
+@font-face{font-family:Fraunces;font-style:normal;font-weight:600 700;font-display:swap;src:url(fonts/fraunces-latin.woff2) format('woff2')}
+@font-face{font-family:Nunito;font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/nunito-latin.woff2) format('woff2')}
 :root{
   --bg:#fdf1f5;--ink:#3a1f33;--soft:#76566d;--card:#ffffff;--line:#f0c9da;--tint:#fbe0ec;--lilac:#efe6fb;--lilac-ink:#4a2f70;--berry:#b2346f;--on-berry:#ffffff;--dark:#3a1f33;
   color-scheme:light dark;
@@ -86,7 +89,7 @@ p{margin:0}
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:6px 6px calc(8px + var(--safe-b))}
 .tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;font-weight:700;color:var(--soft);min-height:50px;justify-content:center}
 .tabs a.sel{color:var(--berry);font-weight:800}
-.sheet-bg{position:fixed;inset:0;background:rgba(36,21,43,.45);z-index:10}
+.sheet-bg{position:fixed;top:0;right:0;bottom:0;left:0;inset:0;background:rgba(36,21,43,.45);z-index:10}
 .sheet{position:fixed;left:0;right:0;bottom:0;z-index:11;max-height:92vh;overflow:auto;background:var(--bg);border-radius:26px 26px 0 0;padding:18px 18px calc(18px + var(--safe-b));display:flex;flex-direction:column;gap:12px;max-width:560px;margin:0 auto}
 .sheet .grab{width:44px;height:5px;border-radius:9px;background:var(--line);margin:0 auto 4px}
 .field{display:flex;flex-direction:column;gap:4px}
@@ -105,3 +108,4 @@ input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-vis
 .hint{background:var(--lilac);color:var(--lilac-ink);border-radius:16px;padding:12px 14px;font-size:14px}
 .photo-full{width:100%;border-radius:16px;display:block}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.boot-info{font-size:12px;color:var(--soft);word-break:break-all;max-width:340px}

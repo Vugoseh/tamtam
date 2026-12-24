@@ -1,0 +1,11 @@
+{
+  "name": "tamtam",
+  "private": true,
+  "description": "TAMTAM routine companion. app.js is built from src/ so it runs on older phones.",
+  "scripts": {
+    "build": "node tools/build.js"
+  },
+  "devDependencies": {
+    "@swc/core": "^1.16.0"
+  }
+}
