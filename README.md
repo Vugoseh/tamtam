@@ -29,3 +29,15 @@ python -m http.server 8000
 ```
 
 Then open http://localhost:8000.
+
+## Second copy on Firebase
+
+Some networks can't reach github.io, so TAMTAM also lives on Firebase Hosting as its own site (`tamtam-routine`) inside the La Saveur Firebase project. It doesn't touch the La Saveur site. From this folder:
+
+```
+firebase login
+firebase hosting:sites:create tamtam-routine
+firebase deploy --only hosting
+```
+
+The first two commands are needed only once. Run `firebase deploy --only hosting` again after each release.
