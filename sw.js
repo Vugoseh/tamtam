@@ -1,8 +1,8 @@
 /* TAMTAM offline support. Bump VERSION on every release so phones pick up the new files.
    Pages and app files come from the internet first (so a phone never gets stuck on an old copy),
    and from the saved copy only when the internet is off or too slow. */
-var VERSION = 'tamtam-2026-12-24-1';
-var SHELL = ['./', 'index.html', 'styles.css?v=4', 'app.js?v=4', 'manifest.webmanifest', 'fonts/fraunces-latin.woff2', 'fonts/nunito-latin.woff2', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
+var VERSION = 'tamtam-2026-12-26-light';
+var SHELL = ['./', 'index.html', 'styles.css?v=5', 'app.js?v=4', 'manifest.webmanifest', 'fonts/fraunces-latin.woff2', 'fonts/nunito-latin.woff2', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 var WAIT_MS = 5000;
 
 self.addEventListener('install', function (e) {

@@ -1,16 +1,15 @@
-/* TAMTAM: blush pink, lilac and berry, plum at night. Fraunces titles, Nunito text. */
+/* TAMTAM: blush pink, lilac and berry. Fraunces titles, Nunito text. */
 /* Fonts are stored with the app (no Google Fonts), so nothing outside GitHub is needed to open it. Fraunces and Nunito: SIL Open Font License. */
 @font-face{font-family:Fraunces;font-style:normal;font-weight:600 700;font-display:swap;src:url(fonts/fraunces-latin.woff2) format('woff2')}
 @font-face{font-family:Nunito;font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/nunito-latin.woff2) format('woff2')}
 :root{
   --bg:#fdf1f5;--ink:#3a1f33;--soft:#76566d;--card:#ffffff;--line:#f0c9da;--tint:#fbe0ec;--lilac:#efe6fb;--lilac-ink:#4a2f70;--berry:#b2346f;--on-berry:#ffffff;--dark:#3a1f33;
-  color-scheme:light dark;
+  color-scheme:light;color-scheme:light only; /* always light, even when the phone or browser is dark */
                         --on-dark:#fdf1f5;
   --pink:#f4a6c4;
   --purple:#c3a6ec;
   --safe-b:env(safe-area-inset-bottom,0px);
 }
-@media(prefers-color-scheme:dark){:root{--bg:#24152b;--ink:#f8e9f2;--soft:#cdb3c8;--card:#311f3b;--line:#4c3358;--tint:#432a4b;--lilac:#3b2c52;--lilac-ink:#e2d4fa;--berry:#f27bb0;--on-berry:#24152b;--dark:#120a16;}}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html,body{height:100%}
